@@ -1,0 +1,25 @@
+A company wants to use an LLM to automatically evaluate other LLM responses.
+
+Task:
+
+Compare:
+
+Human evaluation vs LLM evaluation
+
+For 100+ responses, humans assign scores for:
+	•	Accuracy
+	•	Relevance
+	•	Clarity
+	•	Completeness
+
+Then use an LLM as an automated judge.
+
+Calculate:
+	•	Pearson/Spearman correlation
+	•	Agreement rate
+	•	Mean Absolute Error
+	•	Inter-rater agreement
+	•	Cases where the LLM judge disagrees with humans
+
+Advanced challenge:
+Investigate whether the evaluator LLM has a tendency to prefer longer or more confidently written answers even when they are factually incorrect.
